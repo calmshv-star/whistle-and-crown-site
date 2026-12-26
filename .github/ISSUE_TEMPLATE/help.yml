@@ -1,0 +1,26 @@
+name: Помощь с игрой · Game support
+description: Вопрос или сообщение об ошибке в игре «Свисток и Корона»
+title: "[Игра] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ваш вопрос и имя пользователя будут видны всем. Не публикуйте личные данные, чеки или фотографии людей.
+        This issue is public. Do not post personal details.
+  - type: textarea
+    id: question
+    attributes:
+      label: Что случилось? / What happened?
+      description: Укажите режим и номер уровня, если помните их.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Устройство и версия системы / Device and OS
+      description: Достаточно модели и версии, без серийного номера.
+  - type: input
+    id: version
+    attributes:
+      label: Версия игры / Game version
+      description: На вокзале нажмите кнопку информации.

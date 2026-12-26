@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--midnight:#101e36;--light:#fff4d8;--gold:#ffcb77;--line:#5b6070;--accent:#19304c;--soft:#dfebf6}
+body{margin:0;color:var(--soft);background:var(--midnight);font:18px/1.58 system-ui,-apple-system,sans-serif}
+nav,main,footer{margin:auto;max-width:1180px;padding-inline:clamp(16px,4vw,48px)}
+nav,footer,.brand{display:flex;align-items:center;gap:12px}
+nav,footer{justify-content:space-between;flex-wrap:wrap;padding-block:19px}
+a{color:var(--gold);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover,summary:hover{color:white}
+:focus-visible{outline:3px solid #65d8ff;outline-offset:5px}
+.skip{position:absolute;top:-150px;background:#111b29;padding:12px;left:8px;z-index:10}
+.skip:focus{top:8px}
+.brand,h1,h2{font-family:Georgia,'Times New Roman',serif;color:var(--light);font-weight:bold;line-height:1.12;text-wrap:balance}
+.brand{text-decoration:none;font-size:clamp(21px,2.1vw,28px)}
+.brand img{border-radius:11px}
+.link{font-size:15px}
+.hero{border:1px solid #936f43;border-radius:22px;overflow:hidden;aspect-ratio:2.33;background:#172941}
+.hero img{height:100%;width:100%;object-fit:cover;display:block}
+.hero.small{aspect-ratio:3.3}
+article{max-width:760px;margin:0 auto 72px}
+h1{font-size:clamp(36px,5.6vw,67px);overflow-wrap:anywhere;letter-spacing:-.03em;margin:8px 0 25px}
+h2{font-size:clamp(26px,3vw,34px);margin:1.5em 0 .6em}
+p{margin:.8em 0}
+.sign{color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:2.5rem 0 .65rem}
+.lede{font-size:clamp(19px,2.1vw,23px)}
+details{border-bottom:1px solid var(--line);padding:.96em 0}
+summary{font-weight:650;color:var(--light);cursor:pointer}
+summary::marker{color:var(--gold)}
+.contact{padding:clamp(20px,4vw,35px);background:var(--accent);border-radius:24px;margin-top:3rem;border:1px solid var(--line)}
+.contact h2{margin-top:0}
+.btn{display:inline-block;background:var(--gold);color:var(--midnight);font-size:17px;font-weight:700;border-radius:28px;padding:12px 24px;text-decoration:none;margin-top:8px}
+.btn:hover{color:var(--midnight);background:var(--light)}
+footer{border-top:1px solid var(--line);font-size:15px;color:#c5d5e5}
+aside,small{font-size:16px;color:#bdcfe2}
+@media(max-width:620px){body{font-size:17px}.hero,.hero.small{aspect-ratio:1.6;border-radius:14px}.hero img{object-position:53% center}.brand img{width:36px;height:36px}.sign{margin-top:1.7rem}footer{font-size:14px}nav{gap:9px}.link{font-size:14px}h1{font-size:clamp(29px,7vw,39px)}}
